@@ -1,1 +1,1 @@
-* Only send update packet to clients with the mod installed (NeoForge) 
+* Update to 26.3
