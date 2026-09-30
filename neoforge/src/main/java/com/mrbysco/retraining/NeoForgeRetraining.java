@@ -14,7 +14,7 @@ import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 public class NeoForgeRetraining {
 
 	public NeoForgeRetraining(IEventBus eventBus, ModContainer container, Dist dist) {
-		container.registerConfig(ModConfig.Type.COMMON, RetrainingConfig.commonSpec);
+		container.registerConfig(ModConfig.Type.LOCAL, RetrainingConfig.commonSpec);
 
 		CommonRetraining.init();
 
