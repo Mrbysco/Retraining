@@ -9,9 +9,6 @@ import net.minecraft.network.chat.Component;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.inventory.MerchantMenu;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin(MerchantScreen.class)
 public abstract class MerchantScreenMixin extends AbstractContainerScreen<MerchantMenu> {
@@ -20,8 +17,9 @@ public abstract class MerchantScreenMixin extends AbstractContainerScreen<Mercha
 		super(container, playerInventory, textComponent);
 	}
 
-	@Inject(at = @At("TAIL"), method = "init()V")
-	public void retrainingInit(CallbackInfo ci) {
+	@Override
+	protected void init() {
+		super.init();
 		if (CommonRetraining.isVillager) {
 			this.addRenderableWidget(Button.builder(Component.literal("\u27f3"), (button) -> {
 				Services.PLATFORM.sendResetTradesMessage();

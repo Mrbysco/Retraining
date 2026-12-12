@@ -20,9 +20,6 @@
     ],
     "client": [
       "com.mrbysco.retraining.FabricClientRetraining"
-    ],
-    "modmenu": [
-      "com.mrbysco.retraining.config.RetrainingMenuIntegration"
     ]
   },
   "mixins": [
