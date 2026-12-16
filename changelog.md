@@ -1,1 +1,1 @@
-* Fix crash loading in 26.4
+* Fix startup error (NeoForge)
